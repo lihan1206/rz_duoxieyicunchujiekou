@@ -1,0 +1,17 @@
+.git
+node_modules
+dist
+build
+__pycache__
+.venv
+venv
+target
+.pytest_cache
+.mypy_cache
+.idea
+.vscode
+.npm-cache
+_mb_extract
+_softdoc_build
+_softdoc_check
+*.zip
